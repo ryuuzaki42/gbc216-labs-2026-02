@@ -10,23 +10,26 @@ Apresentar uma solução de alto nível em PDI que utiliza os conceitos apresent
 - Detecção de vagas de estacionamento 
 - Reconhecimento de Faces 
 - Reconhecimento de Impressão Digital 
-- Reconhecimento de Iris 
+- Reconhecimento de Iris - *Grupo 02*
 - Detecção de vídeo de IA 
 - Folhas de Plantas
 - Leitura de Placas de Carros 
 - Detecção e contagem de células 
-- Detecção de linhas de plantio 
+- Detecção de linhas de plantio - *Grupo 09*
 - Contagem de pessoas em protestos 
 - Reconhecimento de pedestres em veículos autônomos 
-- Detecção de incêndios em imagens de satélite 
-- Reconhecimento de letras em libras 
+- Detecção de incêndios em imagens de satélite - *Grupo 06*
+- Reconhecimento de letras em libras - *Grupo 04*
 - Leitura de placas de trânsito 
-- Detecção de Câncer de Mama
+- Detecção de Câncer de Mama - *Grupo 07*
 - Aplicações Forense
 - Funcionamento do QR code e código de barras - *Grupo 01*
 - Análise da nervura das folhas de plantas/árvores para identificação das espécies -  *Grupo 03*.
 - Detecção de número de camiseta de jogador - *Grupo 10*
+- Metamorfose de Pixels: reconstrução de uma imagem-alvo por reorganização de pixels - *Grupo 08*
 - Ideias!?
+
+->Grupo faltantes: 05 11 e 12
 
 ## Instruções
 Mandem no para o email travencolo@ufu.br qual o tema o seu grupo quer trabalhar e a justificativa pelo tema. Quero evitar intersecções de temas, pois o grupo irá apresentar para toda a turma.
